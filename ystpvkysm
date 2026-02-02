@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<img src="https://media0.giphy.com/media/jpqwTJ25fA9HzdeS8Z/giphy_s.gif" alt="Descriptive text">
+    <meta charset="UTF-8">
+    <title>Kysymyssivu</title>
+    <style>
+        body {
+            font-family: New Romantics;
+            background: #f571ae ;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .box {
+            background:#ffb6c1;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            width: 400px;
+        }
+
+        button {
+            margin: 10px;
+            padding: 10px 20px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .yes {
+            background: #4caf50;
+            color: white;
+        }
+
+        .no {
+            background: #f44336;
+            color: white;
+        }
+
+        #answer {
+            margin-top: 20px;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>Haluaistiko tulla kanssani ystävänpäivänä, Aurora?</h2>
+
+    <form action="https://formspree.io/f/maqbpgnq" method="POST">
+        <button class="yes" type="submit" name="answer" value="Kyllä">
+            Kyllä
+        </button>
+
+        <button class="no" type="submit" name="answer" value="Ei">
+            Ei
+        </button>
+    </form>
+
+    <div id="answer">
+            </div>
+</div>
+
+</body>
+</html>
